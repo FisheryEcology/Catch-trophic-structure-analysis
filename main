@@ -71,6 +71,6 @@ Indcatorcalculate <- function(dtind){
   MTI <- htottro/htotbio
   API <- 100*aptro/htotbio
   subresu <- data.frame(linem,MTL,PPR,HTI,MTI,API)
-  colnames(subresu) <- colnames(resu) 
+  colnames(subresu) <- c('slope','MTL','PPR','HTI','MTI','API')
   return(subresu)
 }
